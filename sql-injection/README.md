@@ -8,7 +8,6 @@ and a short mitigation note.
 ## Labs
 
 | # | Lab | Level | Official |
-
 |---|-----|-------|----------|
 | 01 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | Apprentice | [lab](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data) |
 | 02 | SQL injection vulnerability allowing login bypass | Apprentice | [lab](https://portswigger.net/web-security/sql-injection/lab-login-bypass) |
