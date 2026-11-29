@@ -1,6 +1,6 @@
 # Lab 05 — Reflected XSS into HTML context with most tags and attributes blocked
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/most-tags-blocked)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-html-context-with-most-tags-and-attributes-blocked)
 
 **Entry point:** `GET /?search=` · **Obstacle:** WAF allows very few tags/handlers.
 

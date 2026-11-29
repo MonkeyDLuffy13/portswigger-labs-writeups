@@ -1,6 +1,6 @@
 # Lab 06 — Authentication bypass via flawed state machine
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/state-machine)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-flawed-state-machine)
 
 **Entry point:** login requires a role-selection step — skipping it
 defaults to the wrong role.

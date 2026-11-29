@@ -1,6 +1,6 @@
 # Lab 09 — DOM XSS in AngularJS expression with angle brackets and double quotes HTML-encoded
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/angularjs-expression)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-angularjs-expression)
 
 **Entry point:** `GET /?search=` — the term lands inside an `ng-app` region,
 so AngularJS evaluates it as an expression even though `<`/`"` are encoded.

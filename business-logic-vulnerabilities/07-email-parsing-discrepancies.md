@@ -1,6 +1,6 @@
 # Lab 07 — Bypassing access controls using email address parsing discrepancies
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/email-address-parsing-discrepancies)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-bypassing-access-controls-using-email-address-parsing-discrepancies)
 
 **Entry point:** registration allows only `@ginandjuice.shop` — but the
 validator and the mail server **parse encoded emails differently**.

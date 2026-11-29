@@ -1,6 +1,6 @@
 # Lab 08 — DOM XSS in document.write sink using source location.search inside a select element
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/document-write-select)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
 
 **Entry point:** `GET /product/stock?storeId=` — written by `document.write`
 inside a `<select><option ...>` block.

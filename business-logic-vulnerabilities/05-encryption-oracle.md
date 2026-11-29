@@ -1,6 +1,6 @@
 # Lab 05 — Authentication bypass via encryption oracle
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/encryption-oracle)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-authentication-bypass-via-encryption-oracle)
 
 **Entry point:** the `stay-logged-in` cookie is **encrypted** (not signed),
 and the comment feature's `notification` cookie acts as an

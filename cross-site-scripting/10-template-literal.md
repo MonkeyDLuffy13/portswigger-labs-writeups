@@ -1,6 +1,6 @@
 # Lab 10 — Reflected XSS into a template literal with angle brackets, single, double quotes, and backslash escaped
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/template-literal)
+> **Expert** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-template-literal-angle-brackets-single-double-quotes-backslash-backticks-escaped)
 
 **Entry point:** `GET /?search=` — reflected inside a **backtick template
 literal**; quotes and backslashes are escaped.

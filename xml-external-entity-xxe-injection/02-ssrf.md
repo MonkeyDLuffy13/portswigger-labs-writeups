@@ -1,6 +1,6 @@
 # Lab 02 — Exploiting XXE to perform SSRF attacks
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/xxe/exploiting-xxe-to-perform-ssrf)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/xxe/lab-exploiting-xxe-to-perform-ssrf)
 
 **Entry point:** `POST /product/stock` XML · **Goal:** hit the AWS metadata
 endpoint at `169.254.169.254` and steal IAM credentials.

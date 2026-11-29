@@ -1,6 +1,6 @@
 # Lab 04 — DOM XSS in innerHTML sink using source location.search
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/inner-html)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink)
 
 **Entry point:** blog search — the query is written into an `innerHTML` sink.
 

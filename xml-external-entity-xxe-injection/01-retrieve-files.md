@@ -1,6 +1,6 @@
 # Lab 01 — Exploiting XXE using external entities to retrieve files
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/xxe/exploiting-xxe-to-retrieve-files)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/xxe/lab-exploiting-xxe-to-retrieve-files)
 
 **Entry point:** `POST /product/stock` — the XML body is parsed and the
 `productId` value is echoed in the response.

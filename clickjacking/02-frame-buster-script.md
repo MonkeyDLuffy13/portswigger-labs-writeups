@@ -1,6 +1,6 @@
 # Lab 02 — Clickjacking with a frame-buster script
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/clickjacking/frame-busting-script)
+> **Expert** · [Official lab](https://portswigger.net/web-security/clickjacking/lab-frame-buster-script)
 
 **Entry point:** the target page runs a frame-buster that escapes iframes —
 bypass it with the iframe `sandbox` attribute.

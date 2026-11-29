@@ -1,6 +1,6 @@
 # Lab 04 — Method-based access control
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/access-control/lab-method-based-access-control)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/access-control/lab-method-based-access-control-can-be-circumvented)
 
 **Entry point:** `POST /admin-roles` — authorization enforced only on POST.
 

@@ -1,6 +1,6 @@
 # Lab 04 — 2FA simple bypass
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/authentication/multi-factor/2fa-simple-bypass)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass)
 
 **Entry point:** the session is already authenticated after the password
 step — 2FA is just an extra page.

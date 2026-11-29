@@ -1,6 +1,6 @@
 # Lab 03 — DOM XSS in document.write sink using source location.search
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/dom-based)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
 
 **Entry point:** `GET /?search=` — passed into a `document.write` sink that
 builds an `<img src="...?searchTerms=QUERY">` element.

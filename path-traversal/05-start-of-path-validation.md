@@ -1,6 +1,6 @@
 # Lab 05 — File path traversal, validation of start of path
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-validation-of-start-of-path)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path)
 
 **Entry point:** `GET /image?filename=` · **Obstacle:** the value **must
 start with** the expected base folder (`/var/www/images/`).

@@ -1,6 +1,6 @@
 # Lab 12 — Weak isolation on dual-use endpoint
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/weak-isolation-on-dual-use-endpoint)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-weak-isolation-on-dual-use-endpoint)
 
 **Entry point:** `POST /my-account/change-password` — optional
 `current-password` and a `username` field make it admin-takeover.

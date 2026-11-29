@@ -1,6 +1,6 @@
 # Lab 03 — Blind XXE with out-of-band interaction
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/xxe/blind-xxe-with-out-of-band-interaction)
+> **Expert** · [Official lab](https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction)
 
 **Entry point:** `POST /product/stock` — parsed but never echoed; no error
 

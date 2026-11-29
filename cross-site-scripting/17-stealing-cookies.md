@@ -1,6 +1,6 @@
 # Lab 17 — Exploiting cross-site scripting to steal cookies
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/exploiting-stealing-cookies)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-stealing-cookies)
 
 **Entry point:** stored comment · **Goal:** exfiltrate the victim's session
 cookie and use it.

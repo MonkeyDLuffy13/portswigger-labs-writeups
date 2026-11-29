@@ -1,6 +1,6 @@
 # Lab 16 — Reflected XSS in a canonical link tag
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/canonical-link-tag)
+> **Expert** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-canonical-link-tag)
 
 **Entry point:** `GET /?utm_content=` — reflected inside
 `<link rel="canonical" href="...">`; angle brackets are encoded.

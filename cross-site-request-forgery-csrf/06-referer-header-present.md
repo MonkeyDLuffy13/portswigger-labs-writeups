@@ -1,6 +1,6 @@
 # Lab 06 — CSRF where Referer validation depends on header being present
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/csrf/bypassing-referer-validation/lab-referer-validation-depends-on-header-being-present)
+> **Expert** · [Official lab](https://portswigger.net/web-security/csrf/bypassing-referer-based-defenses/lab-referer-validation-depends-on-header-being-present)
 
 **Entry point:** the Referer check only runs **if the header exists** — so
 remove it.

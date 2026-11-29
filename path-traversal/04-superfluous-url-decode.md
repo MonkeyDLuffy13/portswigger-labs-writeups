@@ -1,6 +1,6 @@
 # Lab 04 — Path traversal sequences stripped with superfluous URL-decode
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-url-decode-superfluous-strip)
+> **Expert** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-superfluous-url-decode)
 
 **Entry point:** `GET /image?filename=` · **Obstacle:** traversal input is
 blocked, but the app URL-decodes the value **more than once**.

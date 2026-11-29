@@ -1,6 +1,6 @@
 # Lab 18 — Exploiting cross-site scripting to capture passwords
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/exploiting-capturing-passwords)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-capturing-passwords)
 
 **Entry point:** stored comment · **Goal:** capture the victim's credentials
 from their browser's autofill.

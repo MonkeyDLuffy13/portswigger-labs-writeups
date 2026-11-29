@@ -1,6 +1,6 @@
 # Lab 01 — Reflected XSS into HTML context with nothing encoded
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/reflected)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
 
 **Entry point:** `GET /?search=` — reflected verbatim into the results page.
 

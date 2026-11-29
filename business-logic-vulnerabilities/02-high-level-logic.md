@@ -1,6 +1,6 @@
 # Lab 02 — High-level logic vulnerability
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/high-level-logic-vulnerability)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-high-level)
 
 **Entry point:** `POST /cart` — `quantity` accepts negative values.
 

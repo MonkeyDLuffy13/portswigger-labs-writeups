@@ -1,6 +1,6 @@
 # Lab 05 — URL-based access control
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/access-control/lab-url-based-access-control)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented)
 
 **Entry point:** the front-end denies `/admin` based on the URL — but the
 back-end routes via `X-Original-URL`.

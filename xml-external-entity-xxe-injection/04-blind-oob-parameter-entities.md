@@ -1,6 +1,6 @@
 # Lab 04 — Blind XXE with out-of-band interaction via XML parameter entities
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/xxe/blind-xxe-with-out-of-band-interaction-via-xml-parameter-entity)
+> **Expert** · [Official lab](https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction-using-parameter-entities)
 
 **Entry point:** `POST /product/stock` · **Obstacle:** the request may not
 

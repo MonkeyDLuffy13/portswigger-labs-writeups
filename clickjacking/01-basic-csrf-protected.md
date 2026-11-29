@@ -1,6 +1,6 @@
 # Lab 01 — Basic clickjacking with CSRF token protection
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/clickjacking/basic-csrf-protected)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/clickjacking/lab-basic-csrf-protected)
 
 **Entry point:** `POST /my-account/change-email` — protected by a CSRF token
 (and the form is prefilled via `?email=`), so pure request forgery fails —

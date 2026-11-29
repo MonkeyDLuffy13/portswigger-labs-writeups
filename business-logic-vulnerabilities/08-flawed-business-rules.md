@@ -1,6 +1,6 @@
 # Lab 08 — Flawed enforcement of business rules
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/flawed-enforcement-of-business-rules)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules)
 
 **Entry point:** two coupons (`NEWCUST5`, `SIGNUP30`) — "already applied"
 is checked only for **consecutive** duplicates.

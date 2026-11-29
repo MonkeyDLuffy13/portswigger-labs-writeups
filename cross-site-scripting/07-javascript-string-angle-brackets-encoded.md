@@ -1,6 +1,6 @@
 # Lab 07 — Reflected XSS into a JavaScript string with angle brackets HTML encoded
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/javascript-string-html-encoded)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-html-encoded)
 
 **Entry point:** `GET /?search=` — reflected inside a JS string; `<`/`>` are
 HTML-encoded, but the single quote is **not** escaped.

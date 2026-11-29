@@ -1,6 +1,6 @@
 # Lab 06 — Reflected XSS into a JavaScript string with single quote and backslash escaped
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/javascript-string)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-single-quote-backslash-escaped)
 
 **Entry point:** `GET /?search=` — reflected inside a JavaScript string
 literal; `'` and `\` are backslash-escaped.

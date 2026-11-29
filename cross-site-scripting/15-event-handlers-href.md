@@ -1,6 +1,6 @@
 # Lab 15 — Reflected XSS with event handlers and href attributes blocked
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/event-handlers-href)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-event-handlers-and-href-attributes-blocked)
 
 **Entry point:** `GET /?search=` · **Obstacle:** all event handlers and plain
 `href` are blocked — but `xlink:href` inside SVG is not.

@@ -1,6 +1,6 @@
 # Lab 06 — File path traversal, validation of file extension with null byte bypass
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-extension-filter-null-byte-bypass)
+> **Expert** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass)
 
 **Entry point:** `GET /image?filename=` · **Obstacle:** the filename **must
 end with** `.png`.

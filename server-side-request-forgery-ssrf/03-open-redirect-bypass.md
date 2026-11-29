@@ -1,6 +1,6 @@
 # Lab 03 — SSRF with filter bypass via an open redirect vulnerability
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/ssrf/ssrf-with-filter-bypass-via-open-redirect)
+> **Expert** · [Official lab](https://portswigger.net/web-security/ssrf/lab-ssrf-filter-bypass-via-open-redirection)
 
 **Entry point:** `stockApi` — strictly allow-listed to
 `stock.weliketoshop.net`.

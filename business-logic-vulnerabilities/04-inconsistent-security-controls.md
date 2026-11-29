@@ -1,6 +1,6 @@
 # Lab 04 — Inconsistent security controls
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/inconsistent-security-controls)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-security-controls)
 
 **Entry point:** the admin panel is restricted to `@dontwannacry.com` emails
 

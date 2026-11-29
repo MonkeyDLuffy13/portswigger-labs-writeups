@@ -1,6 +1,6 @@
 # Lab 14 — Reflected XSS with some SVG markup allowed
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/svg-markup)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-some-svg-markup-allowed)
 
 **Entry point:** `GET /?search=` · **Obstacle:** `<script>` and common
 handlers are blocked, but some SVG tags pass the WAF.

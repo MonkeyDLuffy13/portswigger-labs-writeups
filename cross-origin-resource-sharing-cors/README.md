@@ -7,8 +7,8 @@
 
 | # | Lab | Level | Official |
 |---|-----|-------|----------|
-| 1 | CORS vulnerability with basic origin reflection | APPRENTICE | [lab](https://portswigger.net/web-security/cors/lab-basic-origin-reflection-attack) |
-| 2 | CORS vulnerability with trusted null origin | APPRENTICE | [lab](https://portswigger.net/web-security/cors/lab-null-origin-whitelisted-attack) |
-| 3 | CORS vulnerability with trusted insecure protocols | PRACTITIONER | [lab]() |
+| 1 | CORS vulnerability with basic origin reflection | PRACTITIONER | [lab](https://portswigger.net/web-security/cors/lab-basic-origin-reflection-attack) |
+| 2 | CORS vulnerability with trusted null origin | PRACTITIONER | [lab](https://portswigger.net/web-security/cors/lab-null-origin-whitelisted-attack) |
+| 3 | CORS vulnerability with trusted insecure protocols | PRACTITIONER | [lab](https://portswigger.net/web-security/cors/lab-breaking-https-attack) |
 
 \1\u2705 [03-insecure-protocol.md](03-insecure-protocol.md) |

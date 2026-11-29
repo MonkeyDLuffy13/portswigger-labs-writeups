@@ -1,6 +1,6 @@
 # Lab 11 — Insufficient workflow validation
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/insufficient-workflow-validation)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-insufficient-workflow-validation)
 
 **Entry point:** checkout is a sequence — but only the *last* request
 confirms the order, and it isn't validated against the cart.

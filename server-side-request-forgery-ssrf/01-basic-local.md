@@ -1,6 +1,6 @@
 # Lab 01 — Basic SSRF against the local server
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/ssrf/basic-ssrf-against-local-server)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost)
 
 **Entry point:** `POST /product/stock` — form parameter `stockApi` is
 requested server-side.

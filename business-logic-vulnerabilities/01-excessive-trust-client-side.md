@@ -1,6 +1,6 @@
 # Lab 01 — Excessive trust in client-side controls
 
-> **Apprentice** · [Official lab](https://portswigger.net/web-security/logic-flaws/excessive-trust-in-client-side-controls)
+> **Apprentice** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls)
 
 **Entry point:** `POST /cart` — the `price` parameter is set by the client.
 

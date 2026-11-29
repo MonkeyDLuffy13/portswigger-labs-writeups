@@ -1,6 +1,6 @@
 # Lab 03 — Path traversal sequences stripped non-recursively
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-non-recursive-strip)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/file-path-traversal/lab-sequences-stripped-non-recursively)
 
 **Entry point:** `GET /image?filename=` · **Obstacle:** `../` is stripped —
 but only **once**, non-recursively.

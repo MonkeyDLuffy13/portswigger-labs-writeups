@@ -1,6 +1,6 @@
 # Lab 09 — Inconsistent handling of exceptional input
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/exceptional-input)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-handling-of-exceptional-input)
 
 **Entry point:** newsletter signup stores the email in an oversized JSON
 "blob"; a username **longer than the blob** truncates and overwrites it.

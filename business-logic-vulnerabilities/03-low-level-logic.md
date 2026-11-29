@@ -1,6 +1,6 @@
 # Lab 03 — Low-level logic flaw
 
-> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/low-level-logic-flaw)
+> **Practitioner** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-low-level)
 
 **Entry point:** the cart total is a signed 32-bit integer (in cents) that
 overflows; max 2-digit quantity per request.

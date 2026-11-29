@@ -1,6 +1,6 @@
 # Lab 10 — Infinite money logic flaw
 
-> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/infinite-money)
+> **Expert** · [Official lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-infinite-money)
 
 **Entry point:** buy $10 gift card with a 30% coupon ($7), redeem for $10
 
