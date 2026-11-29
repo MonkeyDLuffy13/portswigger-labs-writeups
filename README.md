@@ -39,7 +39,8 @@ links, and per-lab solution files.
 | API Testing | 5 | [api-testing/](api-testing/) |
 | Web LLM Attacks | 8 | [web-llm-attacks/](web-llm-attacks/) |
 | Web Cache Deception | 5 | [web-cache-deception/](web-cache-deception/) |
-| **Total** | **273 labs · 31 topics** | |
+| MCP Server Vulnerabilities | 6 | [mcp-server-vulnerabilities/](mcp-server-vulnerabilities/) |
+| **Total** | **279 labs · 32 topics** | |
 
 ## About the lab lists
 
@@ -56,7 +57,7 @@ published), so the repository covers every current topic.
 .
 ├── <topic>/                 # one folder per topic
 │   ├── README.md            # lab table (verified links) + notes
-│   └── NN-*.md              # solution files (274 full write-ups)
+│   └── NN-*.md              # solution files (280 full write-ups)
 └── _TEMPLATE.md             # template for new write-ups
 ```
 
